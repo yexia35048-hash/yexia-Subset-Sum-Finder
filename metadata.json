@@ -1,0 +1,5 @@
+{
+  "name": "Subset Sum Finder",
+  "description": "Finds all combinations of numbers from a list that add up to a specific target sum.",
+  "requestFramePermissions": []
+}
